@@ -1,7 +1,7 @@
 # Welcome to group D5-group
 ## Team leader prof.Ramesh.katti
 ### Members information
-|si.no|Name|Branch|Hobbies|contact|photos|
+|SI.no|Name|Branch|Hobbies|Contact|Photos|
 |-----|----|------|-------|-------|------|
 |1|soumya ganagi|E&C|watching movies,reading books|9483947053| <img src="https://user-images.githubusercontent.com/105410114/168560731-a0e08c0f-8b5d-4e9a-bf9d-dfa437595b7d.jpeg" width="150" height="170">|
 |2|shreyas patil|CS|cycling|7019651810|<img scr="(https://user-images.githubusercontent.com/105410114/168560818-9ee08012-857d-4f07-9cff-500f9460e55c.jpeg" width="150" height="170">|
